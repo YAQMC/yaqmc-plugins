@@ -3,11 +3,11 @@
   "sources": {
     "plugins:sdk/plugin/src/index.ts": "84a3b11327d617b20d1c83de15e18e904713e1a4a5acd683a4431b27e2daa136",
     "client:wit/yaqmc-provider/yaqmc-provider.wit": "eb483acffaac7b1b3830d176428bc98a30ca477048f44fb2a1c194aeaeaa0d1b",
-    "client:src/application/plugin-runtime.ts": "6668aa607035b6bb0082abbde9e81e26b6730fcb8dffaf4cdbfdb82b1fc87210",
+    "client:src/application/plugin-runtime.ts": "271f74f25f7ea81918347b133ad90f4aca0b32c9688737cc4425bc5c46d898e5",
     "client:src/application/plugin-shortcuts.ts": "04db15c3ad86a0957b1430967e2c50e9b5a4a0cb772875dc5ffd733cb7d8e88d",
     "client:packages/yaqmc-client/src/shortcuts.ts": "633b10d4f89b38c8438f34d5e8dc8ad55cd93a41a0fc3c3605433bf13ab0528f",
     "client:crates/yaqmc-core/src/plugin/host/playlists.rs": "31966516929b498df4c3e6595e965695698f90513650a5b4a0af465539d4b12e",
-    "client:crates/yaqmc-core/src/plugin/host.rs": "c0ffd9a24f1cd95a91d1a11cd3a347ff66d27617c082430626dc1e843b282b5f",
+    "client:crates/yaqmc-core/src/plugin/host.rs": "99cd6559660783c029c6bd9124bb4914a5ecbffb370544d1e798b8e412f757ed",
     "client:crates/yaqmc-core/src/plugin/host/activation.rs": "8ea6cf06de807fb6960c12707f225531aa011e291c74451630287c92f4a1bb53",
     "client:src/application/plugin-pages.ts": "0a4868754a61cb4d6381e91ce49eae8b7f5608a6d0cb51cbdc71c348ecfe9952",
     "client:src/application/plugin-ui.ts": "f9f59592e6404d0b0143fceee425327267825c612de84df22a9e612b7f62f327",
