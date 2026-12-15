@@ -25,7 +25,7 @@
     "client:packages/yaqmc-client/src/bridges/electron.ts": "213dd6e3ba571ff56ccab54da9135936292ad9eb91cc240845b3cc27e7d99953",
     "client:packages/yaqmc-client/src/bridges/android.ts": "05bfc2951b6622cc02057dddafe706743b254100d74c53fb124a6ee50a415fca",
     "client:apps/desktop/main/plugin-files.ts": "3e028cc2c5f19fefd75d6bfefadef06098498f1856647fd7e9c730389410b7ce",
-    "client:apps/desktop/main/ipc/host-handlers.ts": "e2bdc7c48517a38d7d74313590d6fc05d8c49c6f3bd0d4adc6fc1cb42cb2ffcb",
+    "client:apps/desktop/main/ipc/host-handlers.ts": "4c40f057b28ab0607726465d4bcac585c0cc9b100b91ff1db991148d96cdb02c",
     "client:apps/android/android/app/src/main/java/org/yaqmc/android/plugin/PluginFiles.kt": "765bb1240dd183164ee55b3850c65def7686e940d541b20269ec62d4669c37f2",
     "client:apps/android/android/app/src/main/java/org/yaqmc/android/plugin/PluginFilePolicy.kt": "f88abd1c5fc10d2222cb454f98f82e945ca24d9bd8ce17493cd20caae6748464",
     "client:apps/android/android/app/src/main/java/org/yaqmc/android/plugin/YaqmcNativePlugin.kt": "23c344e76219b552112c676cebcce3ef29927f988569e163e4ca92c92291739e",
